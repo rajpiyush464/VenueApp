@@ -1,0 +1,15 @@
+.dashboard-card {
+  border-radius: 18px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  background: white;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+}
+
+.dashboard-card h4 {
+  color: #dc3545; /* red highlight */
+}
